@@ -1,0 +1,20 @@
+.search
+{
+    margin: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+}
+.search input
+{
+    font-size: 24px;
+    text-align: center;
+    width: 100%;
+    border: 0px;
+}
+.search input:focus
+{
+   outline: none;
+   border: 0;
+   border-bottom: 1px solid #CCC;
+
+}
